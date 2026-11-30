@@ -1,4 +1,4 @@
-<p id="one">
+<!-- <p id="one">
     GIRISASTHA
 </p>
 <script>
@@ -26,12 +26,12 @@ a.textContent="SABARI"
 <script>
     var g=document.getElementById("num1")
     var s=document.getElementById("num2")
-    var r=document.getElementById("result")
-    var gvalue=Number(g.value)
-    var svalue=Number(s.value)
-    var sum=gvalue+svalue
+    var r=document.getElementById("result")  
     function ADD()
     {
+           var gvalue=Number(g.value)
+    var svalue=Number(s.value)
+    var sum=gvalue+svalue
         r.textContent=sum
     }
 </script><br><br><br>
@@ -46,9 +46,6 @@ a.textContent="SABARI"
     var z=document.getElementById("no1")
     var y=document.getElementById("no2")
     var x=document.getElementById("giri")
-    var zvalue=Number(z.value)
-    var yvalue=Number(y.value)
-    var total =zvalue-yvalue
     function sub()
     {
     var zvalue=Number(z.value)
@@ -56,4 +53,25 @@ a.textContent="SABARI"
     var total =zvalue-yvalue
         x.textContent=total
     }
-    </script>
+    </script> -->
+   <h1>GUESS THE NUMBER</h1>
+   <input id="guess" placeholder="Enter a number">
+   <button onclick="check()">Check</button>
+   <p id="message">WORNG OR RIGHT</p>
+   <script>
+    var a=document.getElementById("guess")
+    var b=document.getElementById("message")
+    var c=Math.floor(Math.random()*10)
+    console.log(c)
+    function check()
+    {
+        var guessValue=Number(a.value)
+        if(guessValue===c)
+        {
+            b.textContent="RIGHT"
+        }
+        else
+        {
+            b.textContent="WORNG"
+        }
+    }
